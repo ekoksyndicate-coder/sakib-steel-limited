@@ -44,6 +44,7 @@ export function SakibSite() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState<SteelProduct | null>(null);
+  const [productCategory, setProductCategory] = useState<"ALL" | "REBAR" | "FASTBUILD" | "WIRE">("ALL");
   const [orderModalOpen, setOrderModalOpen] = useState(false);
   const [orderProductSlug, setOrderProductSlug] = useState(STEEL_PRODUCTS[0]?.slug ?? "");
   const [investorCompanies, setInvestorCompanies] = useState({
@@ -400,8 +401,34 @@ export function SakibSite() {
               </p>
             </div>
 
+            <div className="flex flex-wrap items-center gap-2 mb-8">
+              {(
+                [
+                  { id: "ALL", labelEn: "All Products", labelBn: "সকল পণ্য" },
+                  { id: "REBAR", labelEn: "TMT Rebars", labelBn: "টিএমটি রড" },
+                  { id: "FASTBUILD", labelEn: "FastBuild Services", labelBn: "ফাস্টবিল্ড সেবা" },
+                  { id: "WIRE", labelEn: "Wires & Slag", labelBn: "ওয়্যার ও স্ল্যাগ" },
+                ] as const
+              ).map((tab) => (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => setProductCategory(tab.id)}
+                  className={`px-4 py-2 text-xs font-bold uppercase tracking-wider border transition-colors ${
+                    productCategory === tab.id
+                      ? "bg-brand-red border-brand-red text-white"
+                      : "bg-white border-brand-border text-brand-navy hover:border-brand-red hover:text-brand-red"
+                  }`}
+                >
+                  {isBn ? tab.labelBn : tab.labelEn}
+                </button>
+              ))}
+            </div>
+
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {STEEL_PRODUCTS.map((product) => (
+              {STEEL_PRODUCTS.filter(
+                (p) => productCategory === "ALL" || p.category === productCategory
+              ).map((product) => (
                 <motion.div
                   key={product.id}
                   initial={{ opacity: 0, y: 16 }}

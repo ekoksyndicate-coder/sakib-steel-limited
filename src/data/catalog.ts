@@ -84,21 +84,97 @@ export const STEEL_PRODUCTS: SteelProduct[] = [
   },
   {
     id: "prod-4",
-    slug: "sakib-xtrong-fastbuild",
-    nameEn: "Sakib Xtrong & FastBuild",
-    nameBn: "সাকিব এক্সট্রং ও ফাস্টবিল্ড",
-    grade: "Cut & Bend / Couplers / WWR",
+    slug: "sakib-xtrong-square-bar",
+    nameEn: "Sakib Xtrong & Square Bar",
+    nameBn: "সাকিব এক্সট্রং ও স্কয়ার বার",
+    grade: "Xtrong / Square Bar",
+    category: "REBAR",
+    summaryEn:
+      "Precision-rolled structural bars and Square Bars tailored for industrial fabrication, gates, and reinforced frameworks.",
+    summaryBn:
+      "ইন্ডাস্ট্রিয়াল ফ্যাব্রিকেশন, গেট ও কাঠামোগত কাজের জন্য নিখুঁতভাবে তৈরি স্ট্রাকচারাল বার ও স্কয়ার বার।",
+    imageUrl: "/images/product-rebar.jpg",
+    specs: [
+      { label: "Profile", value: "Square / Deformed" },
+      { label: "Finish", value: "Hot-Rolled Precision" },
+      { label: "Application", value: "Fabrication / Framing" },
+      { label: "Length", value: "12m Standard" },
+    ],
+  },
+  {
+    id: "prod-5",
+    slug: "sakib-bbs-cut-and-bend",
+    nameEn: "BBS and Cut & Bend",
+    nameBn: "বিবিএস এবং কাট অ্যান্ড বেন্ড",
+    grade: "FastBuild Service",
     category: "FASTBUILD",
     summaryEn:
-      "Factory-precision BBS Cut & Bend, SecuRing stirrups, mechanical couplers, and welded wire reinforcement.",
+      "Factory-precision Bar Bending Schedule (BBS) and automated Cut & Bend steel reducing site wastage by up to 8%.",
     summaryBn:
-      "ফ্যাক্টরিতে তৈরি কাট অ্যান্ড বেন্ড, সিকিউরিং স্টিরাপ, কাপলার এবং ওয়েল্ডেড ওয়্যার রিইনফোর্সমেন্ট।",
+      "ফ্যাক্টরিতে তৈরি কাট অ্যান্ড বেন্ড সেবা যা সাইটে অপচয় সর্বোচ্চ ৮% পর্যন্ত কমিয়ে আনে।",
     imageUrl: "/images/product-wires.jpg",
     specs: [
       { label: "Wastage Saving", value: "Up to 8%" },
       { label: "Time Saving", value: "Up to 35%" },
-      { label: "Services", value: "BBS, Stirrups, Couplers" },
-      { label: "Quality Control", value: "Automated CNC" },
+      { label: "Accuracy", value: "Automated CNC" },
+      { label: "Delivery", value: "Ready-to-Install" },
+    ],
+  },
+  {
+    id: "prod-6",
+    slug: "sakib-stirrups-couplers",
+    nameEn: "Stirrups & Couplers",
+    nameBn: "স্টিরাপ ও কাপলার",
+    grade: "SecuRing / Couplers",
+    category: "FASTBUILD",
+    summaryEn:
+      "Engineered ready-to-install SecuRing stirrups and mechanical couplers accelerating construction timelines by up to 35%.",
+    summaryBn:
+      "নির্মাণ সময় সর্বোচ্চ ৩৫% কমানোর জন্য প্রস্তুত সিকিউরিং স্টিরাপ ও মেকানিক্যাল কাপলার।",
+    imageUrl: "/images/product-wires.jpg",
+    specs: [
+      { label: "Type", value: "SecuRing & Mechanical" },
+      { label: "Lap Length", value: "Zero Congestion" },
+      { label: "Speed Gain", value: "Up to 35%" },
+      { label: "Standard", value: "ISO / ASTM Compliant" },
+    ],
+  },
+  {
+    id: "prod-7",
+    slug: "sakib-wwr",
+    nameEn: "Welded Wire Reinforcement",
+    nameBn: "ওয়েল্ডেড ওয়্যার রিইনফোর্সমেন্ট",
+    grade: "WWR Mesh",
+    category: "FASTBUILD",
+    summaryEn:
+      "High-tensile welded wire mesh panels for industrial floors, roads, culverts, and precast concrete structures.",
+    summaryBn:
+      "ইন্ডাস্ট্রিয়াল ফ্লোর, রাস্তা, কালভার্ট ও প্রিকাস্ট কংক্রিট কাঠামোর জন্য উচ্চ-শক্তির ওয়্যার মেশ।",
+    imageUrl: "/images/product-wires.jpg",
+    specs: [
+      { label: "Format", value: "Custom Mesh Panels" },
+      { label: "Application", value: "Roads / Floors / Slabs" },
+      { label: "Tensile Strength", value: "High-Tensile Cold Drawn" },
+      { label: "Quality Control", value: "Automated Welding" },
+    ],
+  },
+  {
+    id: "prod-8",
+    slug: "sakib-wire-rod-slag",
+    nameEn: "Sakib Wire Rod & Slag",
+    nameBn: "সাকিব ওয়্যার রড ও স্ল্যাগ",
+    grade: "Wire Rod / Slag",
+    category: "WIRE",
+    summaryEn:
+      "Industrial-grade wire rods and eco-friendly granulated slag supporting sustainable cement and road manufacturing.",
+    summaryBn:
+      "টেকসই সিমেন্ট ও সড়ক নির্মাণের জন্য ইন্ডাস্ট্রিয়াল ওয়্যার রড ও পরিবেশবান্ধব স্ল্যাগ।",
+    imageUrl: "/images/product-wires.jpg",
+    specs: [
+      { label: "Wire Rod Sizes", value: "5.5mm – 12mm" },
+      { label: "Slag Type", value: "Eco-Friendly Granulated" },
+      { label: "Application", value: "Drawing / Cement / Roads" },
+      { label: "Capacity", value: "77,000 MT / Year" },
     ],
   },
 ];

@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "Sakib Steel Limited | Country's Trusted Steel Manufacturer",
+    "description": "Sakib Steel Limited is a leading steel manufacturing company in Bangladesh, delivering high-strength TMT rebars, wire rods, FastBuild services, and sustainable infrastructure solutions."
+  },
+  "topbar": {
+    "needHelp": "Need Help?",
+    "contactSheba": "Contact Sakib Sheba",
+    "searchPlaceholder": "What are you looking for ..."
+  },
+  "nav": {
+    "home": "Home",
+    "company": "Company",
+    "products": "Products & Services",
+    "investors": "Investor Relations",
+    "media": "Media & Resources",
+    "career": "Career",
+    "contact": "Contact Us",
+    "orderOnline": "Order Online"
+  },
+  "hero": {
+    "slide1Badge": "Sakib Steel Limited",
+    "slide1Title": "Building Bangladesh's Future with Unmatched Strength",
+    "slide1Subtitle": "Precision-engineered B500DWR and B600D-R TMT rebars crafted for seismic resilience, national megaprojects, and enduring homes.",
+    "slide2Badge": "National Infrastructure",
+    "slide2Title": "The Backbone of Iconic Bridges & Skylines",
+    "slide2Subtitle": "From cable-stayed bridges to high-rise towers, engineers trust Sakib Steel for zero-compromise metallurgical quality.",
+    "ctaOrder": "Order Now",
+    "ctaExplore": "Explore Products"
+  },
+  "products": {
+    "sectionTitle": "Products & Services",
+    "sectionSubtitle": "World-class steel solutions engineered to international standards for every construction requirement.",
+    "orderNow": "Order Now",
+    "viewSpecs": "View Specs",
+    "closeModal": "Close"
+  },
+  "investors": {
+    "sectionTag": "ABOUT BUSINESS",
+    "sectionTitle": "Investor Relations",
+    "selectCompany": "Select Company",
+    "company1": "Sakib Steels Limited",
+    "company2": "Sakib Re-Rolling Mills Limited",
+    "financialTitle": "Financial Statements",
+    "financialDesc": "Sakib Re-Rolling Mills Limited and Sakib Steels Limited are committed to full transparency. Quarterly and audited Financial Statements of both companies are available here.",
+    "psiTitle": "Price Sensitive Information",
+    "psiDesc": "The latest Price Sensitive Information (PSI) disclosures are published here for both Sakib Re-Rolling Mills Limited and Sakib Steels Limited.",
+    "annualTitle": "Annual Report",
+    "annualDesc": "Explore the Annual Reports of Sakib Re-Rolling Mills Limited and Sakib Steels Limited, containing detailed financial and operational performance.",
+    "downloadPdf": "View Report"
+  },
+  "news": {
+    "sectionTitle": "News & Updates",
+    "viewAll": "VIEW ALL",
+    "readMore": "Read More"
+  },
+  "wires": {
+    "title": "SAKIB WIRES",
+    "description": "As a leading steel manufacturer, Sakib Steel Limited continues to power the infrastructure boom in Bangladesh. Our dedicated wire manufacturing unit at Mirsharai in Chattogram produces 77,000 tons of wires per annum — including galvanized wire finished products, ACSR core wire, LRPC strands, MIG wire, and welding electrodes. Backed by a world-class manufacturing setup and state-of-the-art testing lab, Sakib Wires sets the benchmark for safety and durability across the nation.",
+    "cta": "VISIT SAKIB WIRES SITE",
+    "capacityLabel": "Annual Capacity",
+    "capacityValue": "77,000 MT"
+  },
+  "orderModal": {
+    "title": "Request a Steel Quote / Order Online",
+    "subtitle": "Submit your project requirements and our Sakib Sheba team will respond within 2 business hours.",
+    "fullName": "Full Name",
+    "companyName": "Company / Organization",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "product": "Select Product",
+    "quantity": "Quantity (Metric Tons)",
+    "location": "Delivery Location",
+    "message": "Additional Notes",
+    "submit": "Submit Inquiry",
+    "submitting": "Submitting...",
+    "successTitle": "Inquiry Received",
+    "successDesc": "Thank you! Our sales engineering team will contact you shortly with a customized quotation."
+  },
+  "footer": {
+    "aboutText": "Sakib Steel Limited is a leading steel manufacturing company and one of the prominent corporate houses in Bangladesh. Over the years, Sakib Steel products have been chosen for building major national landmarks and infrastructures.",
+    "knowMore": "KNOW MORE",
+    "usefulLinks": "Useful links",
+    "shortcuts": "Shortcuts",
+    "phone": "+88 02 3333 54901",
+    "email": "mail@sakibsteel.com",
+    "copyright": "© Copyright 2026 All Rights Reserved - Sakib Steel Limited."
+  }
+}

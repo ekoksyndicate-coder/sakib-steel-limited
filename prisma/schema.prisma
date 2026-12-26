@@ -1,0 +1,96 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  USER
+  ADMIN
+  EDITOR
+}
+
+enum ProductCategory {
+  REBAR
+  FASTBUILD
+  WIRE
+  SLAG
+}
+
+enum InvestorDocType {
+  FINANCIAL_STATEMENT
+  PSI
+  ANNUAL_REPORT
+}
+
+model User {
+  id           String    @id @default(cuid())
+  name         String?
+  email        String    @unique
+  passwordHash String
+  role         Role      @default(USER)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+}
+
+model Product {
+  id          String          @id @default(cuid())
+  slug        String          @unique
+  nameEn      String
+  nameBn      String
+  grade       String
+  category    ProductCategory
+  summaryEn   String
+  summaryBn   String
+  imageUrl    String
+  specs       Json
+  featured    Boolean         @default(false)
+  sortOrder   Int             @default(0)
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+}
+
+model InvestorDocument {
+  id          String          @id @default(cuid())
+  company     String
+  type        InvestorDocType
+  titleEn     String
+  titleBn     String
+  fiscalYear  String
+  fileUrl     String
+  publishedAt DateTime
+  createdAt   DateTime        @default(now())
+}
+
+model NewsArticle {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  titleEn     String
+  titleBn     String
+  excerptEn   String
+  excerptBn   String
+  contentEn   String
+  contentBn   String
+  imageUrl    String
+  category    String
+  publishedAt DateTime
+  featured    Boolean  @default(false)
+  createdAt   DateTime @default(now())
+}
+
+model OrderInquiry {
+  id          String   @id @default(cuid())
+  fullName    String
+  companyName String?
+  phone       String
+  email       String
+  productSlug String
+  quantityMt  Float
+  location    String
+  message     String?
+  status      String   @default("NEW")
+  createdAt   DateTime @default(now())
+}
